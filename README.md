@@ -4,6 +4,8 @@ Herontwerp van de homeb-pagina van leeflandlimburg.nl als semantische one-pager.
 Alle originele teksten en sectiestructuur zijn behouden; presentatie is gemoderniseerd
 voor conversie en voor latere omzetting naar WordPress / CrocoBuilder.
 
+![Preview](preview.png)
+
 ## Structuur
 
 - `index.html` — semantische one-pager (hero, text, waardekaarten, 4 detailsecties, cta, footer)
